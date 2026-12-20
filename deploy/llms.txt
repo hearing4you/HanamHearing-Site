@@ -1,0 +1,59 @@
+# 하남보청기 언어학습연구소
+
+> 경기도 하남시의 보청기·청력검사·청능재활 전문 센터. 6개 브랜드(Beltone, Oticon, Phonak, Signia, Starkey, Widex) 비교 상담, 정밀 청력검사, 맞춤 피팅, 청능훈련·언어학습을 제공합니다.
+
+## 기본 정보
+- 이름: 하남보청기 언어학습연구소
+- 전화: 031-793-0766
+- 주소: 경기도 하남시 신평로 76, 베라시떼 3층, 301호
+- 운영시간: 평일 09:30~18:00, 토요일 09:30~15:00, 일요일·공휴일 휴무
+- 예약: https://www.hanamhearing.com/support/reservation.html
+
+## 주요 페이지
+- [센터소개 > 센터 소개](https://www.hanamhearing.com/about/)
+- [센터소개 > 센터 둘러보기](https://www.hanamhearing.com/about/tour.html)
+- [센터소개 > 오시는 길](https://www.hanamhearing.com/about/location.html)
+- [보청기 > 보청기 종류](https://www.hanamhearing.com/hearing-aids/)
+- [보청기 > 귀걸이형 (BTE)](https://www.hanamhearing.com/hearing-aids/bte.html)
+- [보청기 > 외이도 리시버형 (RIC)](https://www.hanamhearing.com/hearing-aids/ric.html)
+- [보청기 > 귀속형 (ITE)](https://www.hanamhearing.com/hearing-aids/ite.html)
+- [보청기 > 초소형 고막형 (CIC)](https://www.hanamhearing.com/hearing-aids/cic.html)
+- [브랜드 > 브랜드 전체](https://www.hanamhearing.com/brands/)
+- [브랜드 > 벨톤 Beltone](https://www.hanamhearing.com/brands/beltone.html)
+- [브랜드 > 오티콘 Oticon](https://www.hanamhearing.com/brands/oticon.html)
+- [브랜드 > 포낙 Phonak](https://www.hanamhearing.com/brands/phonak.html)
+- [브랜드 > 시그니아 Signia](https://www.hanamhearing.com/brands/signia.html)
+- [브랜드 > 스타키 Starkey](https://www.hanamhearing.com/brands/starkey.html)
+- [브랜드 > 와이덱스 Widex](https://www.hanamhearing.com/brands/widex.html)
+- [청력검사 > 검사 종류](https://www.hanamhearing.com/hearing-test/)
+- [청력검사 > 상담·검사 과정](https://www.hanamhearing.com/hearing-test/process.html)
+- [청능재활 > 청능훈련·언어학습](https://www.hanamhearing.com/rehab/)
+- [고객지원 > 상담 예약](https://www.hanamhearing.com/support/reservation.html)
+- [고객지원 > 보청기 지원금](https://www.hanamhearing.com/support/subsidy.html)
+- [고객지원 > 자주 묻는 질문](https://www.hanamhearing.com/support/faq.html)
+
+## 브랜드별 최신 모델 (2026년 12월 기준)
+- Beltone(벨톤): Illuminate (2026년 8월, RIC (microRIE 등)); Envision (2025년, RIC); Boost Max S (2025년 8월, BTE · 초고출력); Commence (2026년 2월 확장, RIE 보급형 · 맞춤형 CIC·ITC 추가)
+- Oticon(오티콘): Reveal (2026년 8월, miniRITE (RIC)); Intent (2024년, miniRITE R (RIC)); Intent miniBTE R (2026년 5월, miniBTE R (BTE)); Zeal (2026년 1월 (미국), 소형 충전식 인이어)
+- Phonak(포낙): Audéo EON Sphere (2026년 8월, RIC); Audéo Infinio Ultra Sphere (2025년, RIC); Virto 맞춤형 (라인업, ITE 맞춤형); Naída Lumity (2023년, BTE · 고출력)
+- Signia(시그니아): Pure Charge&Go MaX (2026년 8월, RIC · 충전식); Pure Charge&Go IX (2023년, RIC · 충전식); Insio Charge&Go CIC IX (2026년, CIC · 충전식 맞춤형); Active IX (라인업 (2026년 Active Mini IX 추가), 기성형 이어버드형 ITE)
+- Starkey(스타키): Omega AI+ (2026년 10월, RIC · 충전식); Omega AI+ 충전식 맞춤형 (2026년 10월, ITE 맞춤형 · 충전식); Omega AI (2025년 10월, RIC); Edge AI (2024년, RIC 외)
+- Widex(와이덱스): Allure AI RIC (2026년 5월 발표, RIC RD · 충전식); Allure (2025년 3월, RIC 외); SmartRIC (2023년, RIC · 충전식); Allure ITE R D (2025년, ITE 맞춤형 · 충전식)
+
+## 자주 묻는 질문
+- Q. 보청기 상담과 청력검사 비용이 있나요?
+  A. 상담과 기본 청력검사는 예약 후 방문하시면 부담 없이 받으실 수 있습니다. 자세한 사항은 031-793-0766으로 문의해 주세요.
+- Q. 어떤 브랜드의 보청기를 상담받을 수 있나요?
+  A. 벨톤(Beltone), 오티콘(Oticon), 포낙(Phonak), 시그니아(Signia), 스타키(Starkey), 와이덱스(Widex) 6개 브랜드를 비교 상담해 드립니다.
+- Q. 보청기 정부 지원금을 받을 수 있나요?
+  A. 청각장애 등록이 되어 있으면 국민건강보험공단의 보청기 급여(기준액 131만 원 이내, 자격에 따라 본인부담률 상이)를 받을 수 있습니다. 서류 준비부터 센터에서 안내해 드립니다.
+- Q. 보청기는 한쪽만 해도 되나요?
+  A. 양쪽 난청이라면 양이 착용이 소리 방향 파악과 소음 속 대화에 유리합니다. 검사 결과에 따라 권해 드립니다.
+- Q. 보청기에 적응하는 데 얼마나 걸리나요?
+  A. 개인차가 있지만 보통 2주~3개월 정도입니다. 착용 시간을 점차 늘리고 정기 조절을 받으면 더 빠르게 적응할 수 있습니다.
+- Q. 영업시간과 위치는 어떻게 되나요?
+  A. 경기도 하남시 신평로 76, 베라시떼 3층 301호에 있으며 평일 09:30~18:00, 토요일 09:30~15:00 운영합니다. 일요일과 공휴일은 휴무입니다.
+- Q. 예약 없이 방문해도 되나요?
+  A. 정확한 검사와 충분한 상담을 위해 예약 후 방문을 권해 드립니다. 전화 또는 온라인 예약을 이용해 주세요.
+- Q. 보청기 수명과 사후관리는 어떻게 되나요?
+  A. 보청기 평균 사용 기간은 약 5~7년입니다. 구입 후 정기 점검, 청소, 재조절을 센터에서 지속적으로 해 드립니다.
